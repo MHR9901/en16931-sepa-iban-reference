@@ -1,0 +1,130 @@
+[
+  {
+    "country": "Germany",
+    "code": "DE",
+    "length": 22,
+    "sepa": true,
+    "bban_format": "18n",
+    "example_prefix": "DE89"
+  },
+  {
+    "country": "France",
+    "code": "FR",
+    "length": 27,
+    "sepa": true,
+    "bban_format": "10n,11c,2n",
+    "example_prefix": "FR76"
+  },
+  {
+    "country": "Austria",
+    "code": "AT",
+    "length": 20,
+    "sepa": true,
+    "bban_format": "16n",
+    "example_prefix": "AT61"
+  },
+  {
+    "country": "Switzerland",
+    "code": "CH",
+    "length": 21,
+    "sepa": true,
+    "bban_format": "5n,12c",
+    "example_prefix": "CH93"
+  },
+  {
+    "country": "Netherlands",
+    "code": "NL",
+    "length": 18,
+    "sepa": true,
+    "bban_format": "4a,10n",
+    "example_prefix": "NL91"
+  },
+  {
+    "country": "Belgium",
+    "code": "BE",
+    "length": 16,
+    "sepa": true,
+    "bban_format": "12n",
+    "example_prefix": "BE68"
+  },
+  {
+    "country": "Spain",
+    "code": "ES",
+    "length": 24,
+    "sepa": true,
+    "bban_format": "20n",
+    "example_prefix": "ES91"
+  },
+  {
+    "country": "Italy",
+    "code": "IT",
+    "length": 27,
+    "sepa": true,
+    "bban_format": "1a,10n,12c",
+    "example_prefix": "IT60"
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GB",
+    "length": 22,
+    "sepa": true,
+    "bban_format": "4a,14n",
+    "example_prefix": "GB29"
+  },
+  {
+    "country": "Ireland",
+    "code": "IE",
+    "length": 22,
+    "sepa": true,
+    "bban_format": "4a,14n",
+    "example_prefix": "IE29"
+  },
+  {
+    "country": "Luxembourg",
+    "code": "LU",
+    "length": 20,
+    "sepa": true,
+    "bban_format": "3n,13c",
+    "example_prefix": "LU28"
+  },
+  {
+    "country": "Poland",
+    "code": "PL",
+    "length": 28,
+    "sepa": true,
+    "bban_format": "24n",
+    "example_prefix": "PL61"
+  },
+  {
+    "country": "Sweden",
+    "code": "SE",
+    "length": 24,
+    "sepa": true,
+    "bban_format": "20n",
+    "example_prefix": "SE45"
+  },
+  {
+    "country": "Saudi Arabia",
+    "code": "SA",
+    "length": 24,
+    "sepa": false,
+    "bban_format": "2n,18c",
+    "example_prefix": "SA03"
+  },
+  {
+    "country": "United Arab Emirates",
+    "code": "AE",
+    "length": 23,
+    "sepa": false,
+    "bban_format": "3n,16n",
+    "example_prefix": "AE07"
+  },
+  {
+    "country": "Iraq",
+    "code": "IQ",
+    "length": 23,
+    "sepa": false,
+    "bban_format": "4a,15n",
+    "example_prefix": "IQ98"
+  }
+]
